@@ -1,5 +1,4 @@
-[![MATLAB](https://github.com/carl-isted/ci-configuration-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/carl-isted/ci-configuration-examples/actions/workflows/ci.yml)
-
+[![MATLAB Build](https://github.com/carl-isted/ci-configuration-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/carl-isted/ci-configuration-examples/actions/workflows/ci.yml)
 # Continuous Integration (CI) configuration examples for MATLAB<sup>&reg;</sup>
 
 Are you interested in automating your testing with CI?
